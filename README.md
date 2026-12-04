@@ -66,7 +66,7 @@ Under **Outbound rules**, retain the default rule:
 | CPU | 0.25 vCPU |
 | Memory | 0.5 GB |
 | Task role | None |
-| Task execution role | None |
+| Task execution role | LabRole |
 
 3. Under **Container details**, configure:
 
